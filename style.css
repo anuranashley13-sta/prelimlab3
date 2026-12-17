@@ -1,0 +1,93 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #FFB4C8, #FF9F1C, #7209B7);
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background-color: #7209B7;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 35px;
+}
+
+header h3 {
+    margin-top: 10px;
+    color: #FFB4C8;
+}
+
+/* NAVIGATION */
+nav {
+    background-color: #4B176B;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    padding: 10px 18px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #FF9F1C;
+    border-radius: 20px;
+}
+
+/* MAIN */
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 15px;
+}
+
+section {
+    padding: 35px 20px;
+    border-bottom: 1px solid #FFB4C8;
+}
+
+h2 {
+    color: #7209B7;
+    margin-bottom: 15px;
+}
+
+p {
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+/* IMAGES */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #7209B7;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+
